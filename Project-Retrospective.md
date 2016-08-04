@@ -1,0 +1,6 @@
+User stories are improtant"
+
+> As a User...
+> As a Guest...
+
+these two types do some things the same and others differently. Thinking about it ahead of times helps you see the base actions that need to build out and fast track you for cleaner code
